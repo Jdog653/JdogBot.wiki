@@ -44,6 +44,9 @@ To check the status of a single timer, use the `!timer status <timer#>` command
 `!timer start 1` -> Starts timer 1 which was set to 30 seconds
 
 `!timer clear 1` -> Clears timer 1
+
 `!timer stop 1` -> Stops timer 1
+
 `!timer list` -> Displays a list of timers
+
 `!timer status 1` -> Shows the status of timer 1
